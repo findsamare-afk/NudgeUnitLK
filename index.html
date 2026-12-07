@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NudgeUnitLK | Behavioural Science Studio</title>
+
+    <meta name="description"
+    content="NudgeUnitLK offers behavioural nudging products, consultancy, training and research services.">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    Behavioural science for better everyday decisions.
+</div>
+
+<!-- HEADER -->
+<header>
+    <a href="#home" class="logo">
+        <span class="logo-icon">NU</span>
+        <span>NudgeUnit<span class="orange">LK</span>
+        <small>BEHAVIOURAL SCIENCE STUDIO</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav id="mainNav">
+        <a href="#marketplace">Explore Nudges</a>
+        <a href="#services">Consultancy</a>
+        <a href="#learning">Learning</a>
+        <a href="#about">About</a>
+        <a href="#insights">Insights</a>
+    </nav>
+
+    <div class="header-actions">
+        <button id="openCart" class="cart-button">
+            Cart (<span id="cartCount">0</span>)
+        </button>
+        <a href="#contact" class="button dark">Talk to Us</a>
+    </div>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <span class="eyebrow">BEHAVIOURAL SCIENCE, MADE PRACTICAL</span>
+
+        <h1>
+            Small Nudges.<br>
+            <span>Smarter Decisions.</span><br>
+            Better Outcomes.
+        </h1>
+
+        <p>
+            We turn behavioural insights into practical tools,
+            thoughtful experiences and measurable change
+            for organisations and people.
+        </p>
+
+        <a href="#marketplace" class="button primary">
+            Explore Our Marketplace →
+        </a>
+
+        <a href="#services" class="text-link">
+            Discover Our Consultancy →
+        </a>
+    </div>
+
+    <div class="hero-visual">
+        <div class="hero-circle">
+            <div class="hero-symbol">✳</div>
+            <h2>Understand.<br>Design.<br>Influence.</h2>
+            <p>Insight → Design → Impact</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- CUSTOMER SEGMENTS -->
+<section class="audience-banner">
+    <span>BEHAVIOURAL SCIENCE FOR</span>
+    <strong>BUSINESSES</strong>
+    <strong>GOVERNMENT</strong>
+    <strong>NGOs</strong>
+    <strong>UNIVERSITIES</strong>
+    <strong>INDIVIDUALS</strong>
+</section>
+
+<!-- MARKETPLACE -->
+<section class="section" id="marketplace">
+
+    <div class="section-heading">
+        <span class="eyebrow">THE NUDGE MARKETPLACE</span>
+        <h2>Ideas You Can <span>Put to Work.</span></h2>
+        <p>
+            Explore practical behavioural resources designed
+            to improve decisions and create better experiences.
+        </p>
+    </div>
+
+    <!-- SEARCH AND FILTER -->
+    <div class="market-tools">
+
+        <div class="filters">
+            <button class="filter active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter" data-filter="toolkit">
+                Nudge Toolkits
+            </button>
+
+            <button class="filter" data-filter="template">
+                Templates
+            </button>
+
+            <button class="filter" data-filter="learning">
+                Learning
+            </button>
+        </div>
+
+        <input
+            type="search"
+            id="productSearch"
+            placeholder="Search products..."
+        >
+
+    </div>
+
+    <!-- PRODUCT CARDS -->
+    <div class="product-grid">
+
+        <article class="product-card"
+            data-category="toolkit"
+            data-name="smart savings nudge kit">
+
+            <div class="product-image savings">
+                <span>🌱</span>
+                <h3>SMART SAVINGS</h3>
+            </div>
+
+            <div class="product-info">
+                <small>NUDGE TOOLKIT</small>
+                <h3>Smart Savings Nudge Kit</h3>
+                <p>
+                    Practical prompts and choice-design ideas
+                    that encourage consistent saving habits.
+                </p>
+
+                <strong>LKR 2,500</strong>
+
+                <button class="add-button" data-add="savings">
+                    Add to Cart +
+                </button>
+            </div>
+        </article>
+
+        <article class="product-card"
+            data-category="toolkit"
+            data-name="customer behaviour nudge kit">
+
+            <div class="product-image customer">
+                <span>🛍️</span>
+                <h3>CUSTOMER EXPERIENCE</h3>
+            </div>
+
+            <div class="product-info">
+                <small>NUDGE TOOLKIT</small>
+                <h3>Customer Behaviour Nudge Kit</h3>
+                <p>
+                    Explore defaults, social proof and friction
+                    reduction across customer journeys.
+                </p>
+
+                <strong>LKR 3,500</strong>
+
+                <button class="add-button" data-add="customer">
+                    Add to Cart +
+                </button>
+            </div>
+        </article>
+
+        <article class="product-card"
+            data-category="template"
+            data-name="behavioural audit canvas">
+
+            <div class="product-image audit">
+                <span>🧩</span>
+                <h3>BEHAVIOURAL AUDIT</h3>
+            </div>
+
+            <div class="product-info">
+                <small>DESIGN TEMPLATE</small>
+                <h3>Behavioural Audit Canvas</h3>
+                <p>
+                    A structured canvas to identify target
+                    behaviours, barriers and opportunities.
+                </p>
+
+                <strong>LKR 1,900</strong>
+
+                <button class="add-button" data-add="audit">
+                    Add to Cart +
+                </button>
+            </div>
+        </article>
+
+        <article class="product-card"
+            data-category="learning"
+            data-name="behavioural insights for managers">
+
+            <div class="product-image learning">
+                <span>💡</span>
+                <h3>LEARN & APPLY</h3>
+            </div>
+
+            <div class="product-info">
+                <small>LEARNING RESOURCE</small>
+                <h3>Behavioural Insights for Managers</h3>
+                <p>
+                    An introductory learning pack for managers
+                    and emerging leaders.
+                </p>
+
+                <strong>LKR 2,900</strong>
+
+                <button class="add-button" data-add="manager">
+                    Add to Cart +
+                </button>
+            </div>
+        </article>
+
+    </div>
+
+    <p class="demo-note">
+        Demonstration products and prices. Actual offerings
+        will be added before commercial launch.
+    </p>
+
+</section>
+
+<!-- CONSULTANCY -->
+<section class="services" id="services">
+
+    <div class="section-heading">
+        <span class="eyebrow">CONSULTANCY & PARTNERSHIPS</span>
+
+        <h2>Behaviour Change,<br>
+            <span>Designed Together.</span>
+        </h2>
+
+        <p>
+            From understanding a challenge to designing and
+            testing an intervention, we help you put behavioural
+            science into practice.
+        </p>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <span>01 / DISCOVER</span>
+            <h3>Behavioural Diagnosis</h3>
+            <p>
+                Understand the decision environment, identify
+                barriers and uncover behavioural drivers.
+            </p>
+            <a href="#contact">Discuss a Diagnosis →</a>
+        </div>
+
+        <div class="service-card highlighted">
+            <span>02 / DESIGN</span>
+            <h3>Nudge Strategy & Design</h3>
+            <p>
+                Develop practical interventions, choice
+                architecture and behavioural strategies.
+            </p>
+            <a href="#contact">Design an Intervention →</a>
+        </div>
+
+        <div class="service-card">
+            <span>03 / TEST & LEARN</span>
+            <h3>Research & Evaluation</h3>
+            <p>
+                Plan pilots, experiments and evaluations to
+                understand what works and why.
+            </p>
+            <a href="#contact">Plan a Research Project →</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT AND TARGET CUSTOMERS -->
+<section class="section" id="about">
+
+    <div class="section-heading">
+        <span class="eyebrow">WHO WE WORK WITH</span>
+        <h2>Different Contexts.<br>
+            <span>Human-Centred Solutions.</span>
+        </h2>
+        <p>
+            Behavioural insights can improve decisions
+            across different sectors and communities.
+        </p>
+    </div>
+
+    <div class="audience-grid">
+
+        <div class="audience-card">
+            <span>▦</span>
+            <h3>Businesses</h3>
+            <p>Customer experience, employee engagement and responsible growth.</p>
+        </div>
+
+        <div class="audience-card">
+            <span>🏛</span>
+            <h3>Government</h3>
+            <p>Public service uptake, citizen engagement and policy implementation.</p>
+        </div>
+
+        <div class="audience-card">
+            <span>◎</span>
+            <h3>NGOs</h3>
+            <p>Health, inclusion, sustainability and community behaviour change.</p>
+        </div>
+
+        <div class="audience-card">
+            <span>⌂</span>
+            <h3>Universities</h3>
+            <p>Teaching, research, student experience and institutional practice.</p>
+        </div>
+
+        <div class="audience-card">
+            <span>✦</span>
+            <h3>Individuals</h3>
+            <p>Everyday decision-making, learning and personal habits.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LEARNING -->
+<section class="learning-section" id="learning">
+
+    <div class="learning-content">
+
+        <span class="eyebrow">LEARN WITH NUDGEUNITLK</span>
+
+        <h2>Build Your<br>
+            <span>Behavioural Toolkit.</span>
+        </h2>
+
+        <p>
+            Explore accessible learning resources that translate
+            behavioural science into practical knowledge.
+        </p>
+
+        <ul>
+            <li>Introduction to Behavioural Economics</li>
+            <li>Behavioural Insights for Managers</li>
+            <li>Psychology of Consumer Decisions</li>
+            <li>Behavioural Public Policy</li>
+            <li>Practical Nudge Design Workshops</li>
+        </ul>
+
+        <a href="#contact" class="button primary">
+            Enquire About Training →
+        </a>
+
+    </div>
+
+    <div class="learning-art">
+        <span>💡</span>
+        <h3>LEARN</h3>
+        <h3>APPLY</h3>
+        <h3>REFLECT</h3>
+    </div>
+
+</section>
+
+<!-- INSIGHTS -->
+<section class="section" id="insights">
+
+    <div class="section-heading">
+        <span class="eyebrow">THE INSIGHT JOURNAL</span>
+        <h2>Curious About <span>Behaviour?</span></h2>
+        <p>
+            Ideas and perspectives on how people make decisions
+            and how better-designed environments support better outcomes.
+        </p>
+    </div>
+
+    <div class="insight-grid">
+
+        <article class="insight-card">
+            <div class="insight-image insight-one">
+                MAKE THE EASY CHOICE<br>
+                THE BETTER CHOICE.
+            </div>
+            <small>CHOICE ARCHITECTURE</small>
+            <h3>Why Friction Matters in Everyday Decisions</h3>
+        </article>
+
+        <article class="insight-card">
+            <div class="insight-image insight-two">
+                SMALL STEPS.<br>
+                LASTING HABITS.
+            </div>
+            <small>HABITS & MOTIVATION</small>
+            <h3>Designing Environments That Support Good Habits</h3>
+        </article>
+
+        <article class="insight-card">
+            <div class="insight-image insight-three">
+                TEST.<br>
+                LEARN.<br>
+                IMPROVE.
+            </div>
+            <small>EXPERIMENTATION</small>
+            <h3>Why Testing an Intervention Is Important</h3>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+
+    <div class="contact-intro">
+        <span class="eyebrow">START A CONVERSATION</span>
+
+        <h2>What Behaviour<br>
+            Do You Want to <span>Change?</span>
+        </h2>
+
+        <p>
+            Tell us about your challenge. Let's explore where
+            behavioural insights could make a difference.
+        </p>
+
+        <p><strong>Email:</strong> hello@nudgeunitlk.com</p>
+        <p><strong>Location:</strong> Sri Lanka</p>
+    </div>
+
+    <form id="contactForm">
+
+        <h3>Let's Connect</h3>
+
+        <label>Your Name</label>
+        <input type="text" name="name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+
+        <label>Enquiry Type</label>
+        <select name="type" required>
+            <option value="">Select an option</option>
+            <option>Business</option>
+            <option>Government</option>
+            <option>NGO</option>
+            <option>University</option>
+            <option>Individual</option>
+        </select>
+
+        <label>Your Message</label>
+        <textarea name="message" rows="4" required></textarea>
+
+        <button type="submit" class="button primary">
+            Send Enquiry →
+        </button>
+
+        <small>
+            Demonstration form. It opens the visitor's
+            email application; it does not store submissions.
+        </small>
+
+    </form>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+            <h2>NudgeUnit<span>LK</span></h2>
+            <p>Small Nudges. Smarter Decisions. Better Outcomes.</p>
+        </div>
+
+        <div>
+            <h4>EXPLORE</h4>
+            <a href="#marketplace">Marketplace</a>
+            <a href="#services">Consultancy</a>
+            <a href="#learning">Learning</a>
+        </div>
+
+        <div>
+            <h4>DISCOVER</h4>
+            <a href="#about">About Us</a>
+            <a href="#insights">Insights</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © <span id="year"></span> NudgeUnitLK. All Rights Reserved.
+    </div>
+
+</footer>
+
+<!-- SHOPPING CART PANEL -->
+<div class="cart-overlay" id="cartOverlay">
+
+    <div class="cart-panel">
+
+        <div class="cart-header">
+            <h2>Your Shopping Cart</h2>
+            <button id="closeCart">×</button>
+        </div>
+
+        <div id="cartItems">
+            <p>Your cart is empty.</p>
+        </div>
+
+        <h3 id="cartTotal">Total: LKR 0</h3>
+
+        <p class="demo-note">
+            Demo checkout only. No payment will be collected.
+        </p>
+
+        <button id="checkoutButton" class="button primary">
+            Proceed to Demo Checkout
+        </button>
+
+    </div>
+
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
